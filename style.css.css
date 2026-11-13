@@ -19,3 +19,89 @@
     font-weight: bold;
     font-family: Arial, sans-serif; /* Para que la letra se parezca más al diseño original */
 }
+
+.tamano-bien {
+    display: block;   /* para que se comporte como bloque */
+    width: 100%;     /* opcional: tamaño */
+    height: auto;   /* arriba/abajo 30px y centrado horizontal */
+}
+
+/* 1. El contenedor principal de toda la galería */
+.galeria-peliculas {
+    display: flex;
+    flex-direction: column; /* Apila las filas una debajo de otra verticalmente */
+    gap: 10px; /* Crea el espacio blanco horizontal entre las filas */
+    padding: 200px; /* Da un poco de margen a los lados para que respire */
+    background-color: white; /* Asegura que las líneas de separación sean blancas */
+}
+
+/* 2. Estilo para las dos imágenes gigantes de arriba */
+.pelicula-gigante img {
+    width: 100%; /* Obliga a la foto a ocupar todo el ancho de la pantalla */
+    height: auto; /* Mantiene la proporción para que no se deforme */
+    display: block; /* Elimina un pequeño margen invisible que los navegadores ponen por defecto debajo de las fotos */
+    cursor: pointer; /* Cambia el cursor a una mano cuando pasas por encima de la foto */
+}
+
+/* 3. Estilo para la caja que guarda las 3 imágenes de abajo */
+.pelicula-3 {
+    display: flex;
+    gap: 10px;
+}
+
+.pelicula-3 img {
+    width: 33.33%; /* Cada foto ocupará exactamente una tercera parte (100 dividido entre 3) */
+    height: auto;
+    display: block;
+    object-fit: cover; /* Este truco es genial: si las tres fotos no tienen exactamente la misma medida original, esto las recorta automáticamente para que encajen perfectas sin estirarse */
+    cursor: pointer;
+}
+
+/* --- FOOTER SUPERIOR (Gris) --- */
+.footer-superior {
+    background-color: #f4f4f4; /* Un gris muy clarito */
+    display: flex;
+    justify-content: space-around; /* Separa los iconos a la izquierda y las columnas a la derecha */
+    padding: 60px 20px; /* Da espacio por arriba/abajo y a los lados */
+    align-items: flex-start; /* Para que todo empiece desde arriba */
+}
+
+/* Iconos de redes sociales */
+.iconos-sociales {
+    display: flex;
+    gap: 15px; /* Separación entre los iconos */
+}
+
+.iconos-sociales img {
+    width: 50px; /* Tamaño de los iconos */
+    height: auto;
+}
+
+/* Contenedor de las 4 columnas */
+.footer-enlaces {
+    display: flex;
+    gap: 50px; /* Separación horizontal entre columna y columna */
+}
+
+/* Cada columna individual */
+.columna {
+    display: flex;
+    flex-direction: column; /* Coloca el título y los enlaces uno debajo de otro */
+    gap: 10px; /* Separación vertical entre los textos de cada columna */
+}
+
+.columna h4 {
+    margin-bottom: 5px;
+    font-size: 16px;
+    letter-spacing: 2px; /* Separa un poco las letras del título */
+}
+
+.columna a {
+    text-decoration: none;
+    color: #333; /* Gris oscuro para el texto */
+    font-size: 14px;
+}
+
+.columna a:hover {
+    text-decoration: underline; /* Subraya el enlace al pasar el ratón */
+}

@@ -1,0 +1,5 @@
+.imatge-flotant {
+  float: left;
+  margin-right: 15px; /* Separa el text de la imatge */
+  margin-bottom: 10px;
+}
